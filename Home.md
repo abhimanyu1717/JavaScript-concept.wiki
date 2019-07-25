@@ -1,2 +1,2 @@
 0. https://guides.github.com/features/wikis/
-1. [Closures ](sdfsaff)
+1. [Closures](Closures)
