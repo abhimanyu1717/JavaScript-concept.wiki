@@ -22,3 +22,26 @@ function outer() {
     A(); // it will return 20.
 
 Note:- we have declare x variable inside outer function and x we can access inside inner function because of closure feature. when we declare variable inside outer function inner function preserve the scope of outer function.
+
+Add three number using closure:- 
+`function a(x) {
+
+	console.log('start');
+
+	function b(y) {
+
+		function c(z){
+
+			return (x +y +z);
+
+		}
+
+		return c;
+
+	}
+
+	return b;
+
+}
+
+console.log('aa=' ,a(2)(3)(5));`
