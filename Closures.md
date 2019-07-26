@@ -20,3 +20,5 @@ function outer() {
 
     var A = outer();
     A(); // it will return 20.
+
+Note:- we have declare x variable inside outer function and x we can access inside inner function because of closure feature. when we declare variable inside outer function inner function preserve the scope of outer function.
